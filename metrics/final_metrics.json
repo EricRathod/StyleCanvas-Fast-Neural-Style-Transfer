@@ -1,0 +1,26 @@
+{
+    "model": "StyleCanvas TransformerNet",
+    "architecture": {
+        "parameters": 1679235,
+        "trainable_parameters": 1679235,
+        "residual_blocks": 5
+    },
+    "training": {
+        "epochs": 50,
+        "learning_rate": 0.0005,
+        "content_weight": 100000.0,
+        "style_weight": 100000000.0,
+        "tv_weight": 1e-06,
+        "training_images": 5,
+        "training_time_seconds": 27.138002157211304
+    },
+    "performance": {
+        "average_inference_ms": 14.20126864001304,
+        "inference_std_ms": 4.740149545156014,
+        "approx_fps": 70.4162441644426
+    },
+    "hardware": {
+        "device": "cuda",
+        "gpu": "Tesla T4"
+    }
+}

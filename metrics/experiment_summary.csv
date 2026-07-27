@@ -1,0 +1,3 @@
+Experiment,Style Weight,Epochs,Observation
+Experiment 1,10000000000.0,20,Strong stylization but poor content preservation
+Experiment 2,100000000.0,50,Better structural preservation with balanced style transfer

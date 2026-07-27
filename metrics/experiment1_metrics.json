@@ -1,0 +1,11 @@
+{
+    "average_content_loss": 7.043527762095134,
+    "average_style_loss": 5.32051317444863e-05,
+    "training_time_seconds": 10.506577491760254,
+    "epochs": 20,
+    "content_weight": 100000.0,
+    "style_weight": 10000000000.0,
+    "tv_weight": 1e-06,
+    "learning_rate": 0.001,
+    "number_of_training_images": 5
+}
